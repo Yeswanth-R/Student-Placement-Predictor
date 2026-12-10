@@ -86,3 +86,4 @@ To explore how Machine Learning can be applied to student-related data and build
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+![Project Output](screenshots%20for%20output.png)
